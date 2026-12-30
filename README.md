@@ -1,7 +1,7 @@
 # CRUDS-app-
 Ticnicom 📚
 
-A simple student records app for Android, built for Chahid Aïssa Hamitouche High School (ثانوية الشهيد عيسى حميطوش). The interface is in Arabic with right-to-left support.
+A simple student records app for Android, built for Aissa Hamitouche High School (ثانوية الشهيد عيسى حميطوش). The interface is in Arabic with right-to-left support.
 
 This is one of my first projects. I built it with HTML, CSS and JavaScript, then turned it into an Android app.
 
